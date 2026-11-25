@@ -1,6 +1,10 @@
 # Zoop Unlocked
 
-A mod for **Lightyear Frontier** (1.0) that makes building much faster:
+A mod for **Lightyear Frontier** (1.0) that makes building much faster.
+
+**Download:** [Nexus Mods](https://www.nexusmods.com/lightyearfrontier/mods/66) or [GitHub releases](https://github.com/quinn-stack/zoop-unlocked/releases).
+
+What it does:
 
 - **Zoop (drag-build):** hold the place button and drag to place a whole line of floors or walls at once. This is the game's **own** zoop feature, which the developers built but left switched off. The mod turns on that one feature and changes nothing else.
 - **Rectangles:** drag **diagonally** to fill a whole area.
