@@ -60,7 +60,7 @@ If it doesn't work:
 |---|---|
 | A line | Hold place, drag in a straight line, let go |
 | A floor area | Hold place, drag **diagonally**, let go |
-| A wall | Hold place on the ground, drag along for the length, then raise the crosshair for the height, let go |
+| A wall area | Hold place on the ground, drag **diagonally** (along for the length, up with the crosshair for the height), let go |
 | Cancel | Your usual cancel button while holding |
 
 - Up to **20 pieces** along a line (the game's own limit) and up to **20 extra rows**, **200 pieces** in total.
