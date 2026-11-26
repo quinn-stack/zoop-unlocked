@@ -24,7 +24,7 @@ What it does:
 1. Install UE4SS v4.0.0: extract `UE4SS_v4.0.0.zip` into
    `Lightyear Frontier\FarMech\Binaries\Win64\`
    You should end up with `dwmapi.dll` and a `ue4ss` folder next to `FarMech-Win64-Shipping.exe`.
-2. In `Win64\ue4ss\UE4SS-settings.ini`, set:
+2. In `Win64\ue4ss\UE4SS-settings.ini`, check that this is set (it is already the default in v4.0.0):
    ```ini
    bUseUObjectArrayCache = false
    ```
@@ -44,8 +44,8 @@ To check it loaded, look in `Win64\ue4ss\UE4SS.log` for `[ZoopUnlocked] build ho
 The steps above are the same on Windows, without step 4 (Windows loads `dwmapi.dll` from the game folder by itself, so no launch option is needed). In more detail:
 
 1. **Find the game folder:** in Steam, right-click **Lightyear Frontier** → **Manage** → **Browse local files**. Open `FarMech\Binaries\Win64`. This is the folder that contains `FarMech-Win64-Shipping.exe`.
-2. **Install UE4SS:** download `UE4SS_v4.0.0.zip` from the [official UE4SS releases page](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0). Right-click it → **Extract All**, then copy the **contents** into `Win64`. Afterwards `dwmapi.dll` and the `ue4ss` folder must sit directly next to `FarMech-Win64-Shipping.exe`, not inside an extra subfolder.
-3. **Change one setting:** open `Win64\ue4ss\UE4SS-settings.ini` in Notepad, find `bUseUObjectArrayCache` and set it to `false`. Save.
+2. **Install UE4SS:** download `UE4SS_v4.0.0.zip` from the [official UE4SS releases page](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0). Right-click it → **Extract All**. Windows puts the files in a new `UE4SS_v4.0.0` folder; open it and copy **what's inside** (`dwmapi.dll` and the `ue4ss` folder) into `Win64`. Afterwards `dwmapi.dll` and the `ue4ss` folder must sit directly next to `FarMech-Win64-Shipping.exe`, not inside an extra subfolder.
+3. **Check one setting:** open `Win64\ue4ss\UE4SS-settings.ini` in Notepad and find `bUseUObjectArrayCache`. It should already say `false` (the v4.0.0 default); if not, change it to `false` and save.
 4. **Install the mod:** extract the Zoop Unlocked zip and copy its `ue4ss` folder into `Win64`. When Windows asks, choose to **merge** the folders. You should now have `Win64\ue4ss\Mods\ZoopUnlocked\enabled.txt`.
 5. **Play:** start the game from Steam as normal.
 
