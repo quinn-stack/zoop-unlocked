@@ -39,6 +39,23 @@ What it does:
 
 To check it loaded, look in `Win64\ue4ss\UE4SS.log` for `[ZoopUnlocked] build hooks attached`.
 
+### Windows, step by step
+
+The steps above are the same on Windows, without step 4 (Windows loads `dwmapi.dll` from the game folder by itself, so no launch option is needed). In more detail:
+
+1. **Find the game folder:** in Steam, right-click **Lightyear Frontier** → **Manage** → **Browse local files**. Open `FarMech\Binaries\Win64`. This is the folder that contains `FarMech-Win64-Shipping.exe`.
+2. **Install UE4SS:** download `UE4SS_v4.0.0.zip` from the [official UE4SS releases page](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0). Right-click it → **Extract All**, then copy the **contents** into `Win64`. Afterwards `dwmapi.dll` and the `ue4ss` folder must sit directly next to `FarMech-Win64-Shipping.exe`, not inside an extra subfolder.
+3. **Change one setting:** open `Win64\ue4ss\UE4SS-settings.ini` in Notepad, find `bUseUObjectArrayCache` and set it to `false`. Save.
+4. **Install the mod:** extract the Zoop Unlocked zip and copy its `ue4ss` folder into `Win64`. When Windows asks, choose to **merge** the folders. You should now have `Win64\ue4ss\Mods\ZoopUnlocked\enabled.txt`.
+5. **Play:** start the game from Steam as normal.
+
+If it doesn't work:
+
+- **Antivirus:** some antivirus programs (including Windows Defender) flag or quarantine UE4SS's `dwmapi.dll`, because it loads code into the game. This is common for UE4SS. Only download it from the official GitHub page above. If it was removed, restore it and allow it in your antivirus.
+- **Hidden file extensions:** Windows hides extensions by default, so `enabled.txt` shows as `enabled` and `UE4SS.log` as `UE4SS`. That's fine. Don't rename them.
+- **Mod managers:** install manually as above. A mod manager may not put the files in the right place.
+- **Check the log:** `Win64\ue4ss\UE4SS.log` should contain `[ZoopUnlocked] build hooks attached` once you load a world.
+
 ## How to use
 
 | You want | Do this |
@@ -63,7 +80,7 @@ Delete the `Win64\ue4ss\Mods\ZoopUnlocked` folder. To remove UE4SS too, delete `
 - The game's zoop was shelved by the developers, so it may have rough edges of its own.
 - Game updates may break the mod. If that happens, zoop simply switches back off. If the game ever crashes on loading a world, remove the mod and tell us.
 - The longer side of a rectangle follows whichever way you drag furthest.
-- Only tested on Linux (Proton). It should work the same on Windows, but that hasn't been tested yet.
+- Only tested on Linux (Proton). It should work the same on Windows, but that hasn't been tested yet. Reports from Windows players are welcome.
 
 ## Tested setup
 
